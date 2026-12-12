@@ -1,5 +1,8 @@
 # SimulaBchile
 
+[![Versión](https://img.shields.io/badge/Versión-1.0.0-8b5cf6?style=for-the-badge&logoColor=white&labelColor=4c1d95)](https://github.com/barriagada666-collab) [![Node](https://img.shields.io/badge/Node-339933?style=for-the-badge&logoColor=white&logo=node.js)](https://github.com/barriagada666-collab) [![React](https://img.shields.io/badge/React-0891b2?style=for-the-badge&logoColor=white&logo=react)](https://github.com/barriagada666-collab) [![Vite](https://img.shields.io/badge/Vite-646cff?style=for-the-badge&logoColor=white&logo=vite)](https://github.com/barriagada666-collab)
+
+
 Simulador interactivo del **examen teórico de conducir Clase B de CONASET Chile**. Según la descripción del proyecto, incluye la base completa de **280 preguntas oficiales con imágenes**, simulacro de **35 preguntas cronometradas**, preguntas críticas de doble puntaje y explorador de estudio.
 
 ## Funcionalidades
